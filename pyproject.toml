@@ -1,0 +1,18 @@
+[project]
+name = "avm-revenue-optimization"
+version = "1.0.0"
+description = "AVM Gelir Optimizasyonu - Yapay Zeka Platformu"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "xgboost>=2.0",
+    "shap>=0.42",
+    "sqlalchemy>=2.0",
+    "streamlit>=1.30",
+    "plotly>=5.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
